@@ -1,0 +1,76 @@
+/* =========================
+   BASE GLOBAL
+========================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* =========================
+   LAYOUT (SISTEMA)
+========================= */
+.sidebar {
+    background-color: #1f2d3d;
+}
+
+.menu-item {
+    display: block;
+    color: #c2c7d0;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.menu-item:hover {
+    background-color: #3c8dbc;
+    color: white;
+}
+
+.content {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   LANDING PAGE
+========================= */
+.hero {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.feature-card {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background: #1f2d3d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* =========================
+   LOGIN / REGISTER
+========================= */
+.auth-page {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
